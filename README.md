@@ -32,10 +32,10 @@ Download the file for your system from the [latest release](https://github.com/j
 
 | Platform | Download |
 | --- | --- |
-| **Windows** | [`Omniscio-Setup-0.1.139.exe`](https://github.com/jlstradingco/Agent-Orchestrator-releases/releases/download/v0.1.139/Omniscio-Setup-0.1.139.exe) — installer |
-| **macOS (Apple silicon)** | [`Omniscio-0.1.139-arm64.dmg`](https://github.com/jlstradingco/Agent-Orchestrator-releases/releases/download/v0.1.139/Omniscio-0.1.139-arm64.dmg) |
-| **macOS (Intel)** | [`Omniscio-0.1.139.dmg`](https://github.com/jlstradingco/Agent-Orchestrator-releases/releases/download/v0.1.139/Omniscio-0.1.139.dmg) |
-| **Linux** | [`Omniscio-0.1.139.AppImage`](https://github.com/jlstradingco/Agent-Orchestrator-releases/releases/download/v0.1.139/Omniscio-0.1.139.AppImage) |
+| **Windows** | [`Omniscio-Setup-0.1.140.exe`](https://github.com/jlstradingco/Agent-Orchestrator-releases/releases/download/v0.1.140/Omniscio-Setup-0.1.140.exe) — installer |
+| **macOS (Apple silicon)** | [`Omniscio-0.1.140-arm64.dmg`](https://github.com/jlstradingco/Agent-Orchestrator-releases/releases/download/v0.1.140/Omniscio-0.1.140-arm64.dmg) |
+| **macOS (Intel)** | [`Omniscio-0.1.140.dmg`](https://github.com/jlstradingco/Agent-Orchestrator-releases/releases/download/v0.1.140/Omniscio-0.1.140.dmg) |
+| **Linux** | [`Omniscio-0.1.140.AppImage`](https://github.com/jlstradingco/Agent-Orchestrator-releases/releases/download/v0.1.140/Omniscio-0.1.140.AppImage) |
 
 **Before you install:**
 
